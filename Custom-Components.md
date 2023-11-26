@@ -6,7 +6,7 @@ Alright, you should clone the repo.
 There's multiple ways to do this.
 Choose whichever one you want!
 
-## But this is important!
+## Important notice
 You MUST use Visual Studio 2022.
 Anything else might not work.
 You will also need .NET Framework 4.7.2.
